@@ -33,3 +33,10 @@ Sharing of device codes:
 
 I have created a cloud database, to share device codes.
 If you want to utilize the shared database from another platform/app, you can see database information in "Database Specs"
+
+## Project Structure
+
+- `WinBroadlink.dpr/.dproj` — Main GUI application (Delphi/VCL)
+- `SendBLCommand.dpr/.dproj` — Command-line interface tool
+- `Install/setup.exe` — Windows installer
+- `Database Specs` — Cloud database schema documentation
